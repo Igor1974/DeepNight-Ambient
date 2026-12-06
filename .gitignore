@@ -1,0 +1,7 @@
+*
+!update.json
+!release.sh
+!.gitignore
+!pro_assets/
+!pro_assets/*
+*.apk
