@@ -1,0 +1,218 @@
+[
+  {
+    "id": "somafm-groovesalad",
+    "name": "SomaFM: Groove Salad",
+    "url": "https://ice1.somafm.com/groovesalad-128-aac",
+    "mood": "AMBIENT",
+    "subtitle": "Ambient & Downtempo Beats",
+    "bitrate": 128,
+    "codec": "AAC"
+  },
+  {
+    "id": "somafm-dronezone",
+    "name": "SomaFM: Drone Zone",
+    "url": "https://ice1.somafm.com/dronezone-128-aac",
+    "mood": "AMBIENT",
+    "subtitle": "Atmospheric Minimal Textures",
+    "bitrate": 128,
+    "codec": "AAC"
+  },
+  {
+    "id": "somafm-spacestation",
+    "name": "SomaFM: Space Station",
+    "url": "https://ice1.somafm.com/spacestation-128-aac",
+    "mood": "COSMOS",
+    "subtitle": "Mid-tempo Spaced-out Electronica",
+    "bitrate": 128,
+    "codec": "AAC"
+  },
+  {
+    "id": "somafm-deepspaceone",
+    "name": "SomaFM: Deep Space One",
+    "url": "https://ice1.somafm.com/deepspaceone-128-aac",
+    "mood": "COSMOS",
+    "subtitle": "Deep Ambient Space Exploration",
+    "bitrate": 128,
+    "codec": "AAC"
+  },
+  {
+    "id": "somafm-synphaera",
+    "name": "SomaFM: Synphaera",
+    "url": "https://ice1.somafm.com/synphaera-128-aac",
+    "mood": "COSMOS",
+    "subtitle": "Ambient Electronic & Space Synth",
+    "bitrate": 128,
+    "codec": "AAC"
+  },
+  {
+    "id": "somafm-darkzone",
+    "name": "SomaFM: Dark Zone",
+    "url": "https://ice1.somafm.com/darkzone-128-aac",
+    "mood": "AMBIENT",
+    "subtitle": "Deep Nocturnal Soundscapes",
+    "bitrate": 128,
+    "codec": "AAC"
+  },
+  {
+    "id": "somafm-lush",
+    "name": "SomaFM: Lush",
+    "url": "https://ice1.somafm.com/lush-128-aac",
+    "mood": "AMBIENT",
+    "subtitle": "Sensuous Mellow Vocals & Chill",
+    "bitrate": 128,
+    "codec": "AAC"
+  },
+  {
+    "id": "nightride-main",
+    "name": "Nightride FM",
+    "url": "https://stream.nightride.fm/nightride.m4a",
+    "mood": "SYNTHWAVE",
+    "subtitle": "24/7 Synthwave & Outrun",
+    "bitrate": 192,
+    "codec": "AAC"
+  },
+  {
+    "id": "nightride-chillsynth",
+    "name": "Chillsynth FM",
+    "url": "https://stream.nightride.fm/chillsynth.m4a",
+    "mood": "SYNTHWAVE",
+    "subtitle": "Dreamy Chillwave & Analog Synth",
+    "bitrate": 192,
+    "codec": "AAC"
+  },
+  {
+    "id": "nightride-datawave",
+    "name": "Datawave FM",
+    "url": "https://stream.nightride.fm/datawave.m4a",
+    "mood": "SYNTHWAVE",
+    "subtitle": "Cyberpunk & Retro Computer Synth",
+    "bitrate": 192,
+    "codec": "AAC"
+  },
+  {
+    "id": "nightride-spacesynth",
+    "name": "Spacesynth FM",
+    "url": "https://stream.nightride.fm/spacesynth.m4a",
+    "mood": "SYNTHWAVE",
+    "subtitle": "Cosmic Electronic Grooves",
+    "bitrate": 192,
+    "codec": "AAC"
+  },
+  {
+    "id": "somafm-vaporwaves",
+    "name": "SomaFM: Vaporwaves",
+    "url": "https://ice1.somafm.com/vaporwaves-128-aac",
+    "mood": "SYNTHWAVE",
+    "subtitle": "Hypnagogic Vaporwave & Future Funk",
+    "bitrate": 128,
+    "codec": "AAC"
+  },
+  {
+    "id": "somafm-defcon",
+    "name": "SomaFM: DEF CON Radio",
+    "url": "https://ice1.somafm.com/defcon-128-aac",
+    "mood": "SYNTHWAVE",
+    "subtitle": "Hacker Focus & Cyber Beats",
+    "bitrate": 128,
+    "codec": "AAC"
+  },
+  {
+    "id": "plaza-one",
+    "name": "Nightwave Plaza",
+    "url": "https://radio.plaza.one/mp3",
+    "mood": "LOFI",
+    "subtitle": "24/7 Aesthetic Lo-Fi & Vaporwave",
+    "bitrate": 128,
+    "codec": "MP3"
+  },
+  {
+    "id": "somafm-fluid",
+    "name": "SomaFM: Fluid",
+    "url": "https://ice1.somafm.com/fluid-128-aac",
+    "mood": "LOFI",
+    "subtitle": "Instrumental Hip-Hop & Liquid Beats",
+    "bitrate": 128,
+    "codec": "AAC"
+  },
+  {
+    "id": "somafm-beatblender",
+    "name": "SomaFM: Beat Blender",
+    "url": "https://ice1.somafm.com/beatblender-128-aac",
+    "mood": "LOFI",
+    "subtitle": "Deep House & Downtempo Chill",
+    "bitrate": 128,
+    "codec": "AAC"
+  },
+  {
+    "id": "radioparadise-mellow",
+    "name": "Radio Paradise: Mellow",
+    "url": "https://stream.radioparadise.com/mellow-320",
+    "mood": "LOFI",
+    "subtitle": "Eclectic Soft & Acoustic Mix",
+    "bitrate": 320,
+    "codec": "AAC"
+  },
+  {
+    "id": "somafm-secretagent",
+    "name": "SomaFM: Secret Agent",
+    "url": "https://ice1.somafm.com/secretagent-128-aac",
+    "mood": "LOFI",
+    "subtitle": "Stylish Lounge & Downtempo Noir",
+    "bitrate": 128,
+    "codec": "AAC"
+  },
+  {
+    "id": "swiss-jazz",
+    "name": "Radio Swiss Jazz",
+    "url": "https://stream.srg-ssr.ch/m/rsj/aacp_96",
+    "mood": "JAZZ",
+    "subtitle": "Smooth Late-Night Jazz & Soul",
+    "bitrate": 96,
+    "codec": "AAC"
+  },
+  {
+    "id": "tsf-jazz",
+    "name": "TSF Jazz Paris",
+    "url": "https://tsfjazz.ice.infomaniak.ch/tsfjazz-high.mp3",
+    "mood": "JAZZ",
+    "subtitle": "Parisian Night Jazz",
+    "bitrate": 128,
+    "codec": "MP3"
+  },
+  {
+    "id": "somafm-sonicuniverse",
+    "name": "SomaFM: Sonic Universe",
+    "url": "https://ice1.somafm.com/sonicuniverse-128-aac",
+    "mood": "JAZZ",
+    "subtitle": "Nu-Jazz & Avant-Garde Fusion",
+    "bitrate": 128,
+    "codec": "AAC"
+  },
+  {
+    "id": "swiss-classic",
+    "name": "Radio Swiss Classic",
+    "url": "https://stream.srg-ssr.ch/m/rsc_de/aacp_96",
+    "mood": "CLASSICAL",
+    "subtitle": "Timeless Orchestral & Piano",
+    "bitrate": 96,
+    "codec": "AAC"
+  },
+  {
+    "id": "venice-classic",
+    "name": "Venice Classic Radio",
+    "url": "https://uk2.streamingpulse.com/ssl/vcr1",
+    "mood": "CLASSICAL",
+    "subtitle": "Evening Chamber & Classical Works",
+    "bitrate": 128,
+    "codec": "MP3"
+  },
+  {
+    "id": "somafm-gsclassic",
+    "name": "SomaFM: Groove Salad Classic",
+    "url": "https://ice1.somafm.com/gsclassic-128-aac",
+    "mood": "AMBIENT",
+    "subtitle": "Early 2000s Classic Chillout",
+    "bitrate": 128,
+    "codec": "AAC"
+  }
+]
