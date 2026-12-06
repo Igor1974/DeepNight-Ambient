@@ -1,0 +1,10 @@
+*.apk
+*.aar
+.gradle/
+.idea/
+build/
+app/
+sdk/
+*.kts
+*.properties
+*.jks
