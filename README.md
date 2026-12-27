@@ -27,3 +27,15 @@
 - 🎧 **Микшер Природных Шумов:** Треск камина, ночной дождь, гром, шум океана.
 - 🌤️ **Погодная Авто-Адаптация:** Автоматическая синхронизация с реальной погодой в вашем городе.
 - 📺 **Android TV:** Бесплатный плеер, оптимизированный под пульт Smart TV с режимом телезаставки.
+
+## Экосистема DeepNight
+
+Часть независимой экосистемы легких и быстрых приложений **DeepNight**:
+
+- [DeepNight Launcher](https://github.com/Igor1974/Custom-Launcher-ROOT-) - быстрый домашний экран для Android TV
+- [DeepNight ADB Control](https://github.com/Igor1974/DeepNight-ADB-Control) - центр управления, очистки и ускорения Android TV и смартфонов (Android 8-17)
+- [DeepNight Play](https://github.com/Igor1974/DeepNight-Play) - ультралегкий YouTube-клиент для ТВ и смартфонов
+- [DeepNight Cinema](https://github.com/Igor1974/DeepNight-Cinema) - кинотеатр с аппаратным 4K HDR
+- [DeepNight Logs](https://github.com/Igor1974/DeepNight-Logs) - диагностика и ИИ-разбор сбоев для Android TV и смартфонов
+- [DeepNight DSP](https://github.com/Igor1974/DeepNight-DSP) - системный звуковой процессор и эквалайзер
+- [DeepNight Ambient](https://github.com/Igor1974/DeepNight-Ambient) - атмосферный фон и 590+ радиостанций для Android TV
